@@ -1,4 +1,13 @@
 .DS_Store
+
+# Android build output
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/.kotlin/
 .codegraph/
 *.tmp
 node_modules/
