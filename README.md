@@ -73,7 +73,7 @@ APK 位于 android/app/build/outputs/apk/debug/app-debug.apk。
 ## 版权与来源
 
 - HTML5 基线：[liuzhuoling2011/gold-miner](https://github.com/liuzhuoling2011/gold-miner)（commit 11dfa27，2026-11-06），原仓库无 LICENSE；本仓库在此基础上加入 KPA 手柄/Android 壳/暂停/存档等改动。
-- 原画面/音效来自 4399 Flash 1602《黄金矿工》的 SWF 提取素材，权利归原权利人。**当前仅作个人学习原型，不公开分发、不商用；公开或商用前必须替换素材或取得授权。**
+- 原画面/音效来自 4399 Flash 1602《黄金矿工》的 SWF 提取素材，权利归原权利人。本仓库是**不附开源许可证**的公开学习/存档 fan project，不商用、不声称拥有素材；详见 [NOTICE.md](NOTICE.md)。
 - 早期调研与备选参考见 黄金矿工_Flash_复刻调研.md。
 
 ## 版本管理
